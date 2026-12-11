@@ -21,11 +21,11 @@ import Reveal from '../components/Reveal.jsx';
 import SectionTitle from '../components/SectionTitle.jsx';
 import ProjectCard from '../components/ProjectCard.jsx';
 import CTA from '../components/CTA.jsx';
-import { projects } from '../data/projects.js';
+import { projetosPublicados } from '../data/projects.js';
 
 /** Projetos de cliente e modelos nunca se misturam — a separacao e visivel na pagina. */
-const clientes = projects.filter((project) => project.kind === 'cliente');
-const modelos = projects.filter((project) => project.kind !== 'cliente');
+const clientes = projetosPublicados.filter((project) => project.kind === 'cliente');
+const modelos = projetosPublicados.filter((project) => project.kind !== 'cliente');
 
 const portfolioStats = [
   [String(modelos.length), 'modelos prontos'],
@@ -225,7 +225,7 @@ export default function Portfolio() {
 
           <div>
             <p>
-              <strong>Estes seis projetos são modelos, não sites de clientes.</strong> Foram
+              <strong>Estes projetos são modelos, não sites de clientes.</strong> Foram
               criados pela AJ Digital para mostrar na prática o padrão de entrega: estrutura,
               visual, velocidade e integração com WhatsApp.
             </p>

@@ -25,7 +25,7 @@ import Faq from '../components/Faq.jsx';
 import { Link } from 'react-router-dom';
 
 import { guarantees } from '../data/guarantees.js';
-import { projects } from '../data/projects.js';
+import { projetosPublicados } from '../data/projects.js';
 import { positioning } from '../data/catalog.js';
 import CTA from '../components/CTA.jsx';
 
@@ -97,7 +97,7 @@ const construcao = [
 ];
 
 /** O case que prova na pratica o que os quatro cards acima afirmam. */
-const caseCliente = projects.find((project) => project.slug === 'gcr-guia-turistico');
+const caseCliente = projetosPublicados.find((project) => project.slug === 'gcr-guia-turistico');
 
 const idealFor = [
   'Empresas que ainda não têm site profissional',

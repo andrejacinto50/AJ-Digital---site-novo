@@ -277,6 +277,12 @@ export const projects = [
     category: 'Lojas',
     // 'modelo' = demonstracao criada pela AJ Digital; 'cliente' = projeto real publicado.
     kind: 'modelo',
+    /**
+     * Fora do ar temporariamente: o Supabase da demonstracao foi desligado para
+     * liberar slot. Para trazer de volta, apague esta linha - o conteudo abaixo
+     * continua inteiro e o projeto volta a aparecer sozinho em todas as paginas.
+     */
+    oculto: true,
     image: '/lojapremium.webp',
     link: 'https://lojapremium.netlify.app/',
     searchTitle: 'Site para loja com catálogo e pedidos pelo WhatsApp',
@@ -1066,3 +1072,9 @@ export const projects = [
       'Olá, vi o projeto Barbearia Premium Multipágina da AJ Digital e quero um site completo nesse nível para minha barbearia.'
   }
 ];
+
+/**
+ * O que o site mostra. `projects` continua com tudo, inclusive o que esta
+ * oculto, para nao perder conteudo nem quebrar busca por slug interna.
+ */
+export const projetosPublicados = projects.filter((project) => !project.oculto);

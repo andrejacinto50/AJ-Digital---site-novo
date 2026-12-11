@@ -21,13 +21,13 @@ import Reveal from '../components/Reveal.jsx';
 import CTA from '../components/CTA.jsx';
 import Faq from '../components/Faq.jsx';
 import SectionTitle from '../components/SectionTitle.jsx';
-import { projects } from '../data/projects.js';
+import { projetosPublicados } from '../data/projects.js';
 import { guaranteesStrip } from '../data/guarantees.js';
 import { pageSeo, projectSeo } from '../data/seo.js';
 
 export default function ProjectDetails() {
   const { slug } = useParams();
-  const project = projects.find((item) => item.slug === slug);
+  const project = projetosPublicados.find((item) => item.slug === slug);
 
   if (!project) {
     return (
@@ -48,7 +48,7 @@ export default function ProjectDetails() {
   const isClient = project.kind === 'cliente';
 
   const relacionados = (project.related || [])
-    .map((slug) => projects.find((item) => item.slug === slug))
+    .map((slug) => projetosPublicados.find((item) => item.slug === slug))
     .filter(Boolean);
 
   const whatsappMessage = encodeURIComponent(project.ctaMessage || `Olá, vi o projeto ${project.title} da AJ Digital e quero algo parecido.`);

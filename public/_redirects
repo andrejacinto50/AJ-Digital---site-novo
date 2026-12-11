@@ -1,1 +1,5 @@
+# Modelo fora do ar temporariamente: a URL ja esta indexada, entao manda para o
+# portfolio em vez de devolver 404. Apagar esta linha quando o projeto voltar.
+/portfolio/loja-premium-whatsapp   /portfolio   301
+
 /*    /index.html   200

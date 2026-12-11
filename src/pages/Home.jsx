@@ -19,16 +19,9 @@ import SectionTitle from '../components/SectionTitle.jsx';
 import ProjectCard from '../components/ProjectCard.jsx';
 import CTA from '../components/CTA.jsx';
 import Faq from '../components/Faq.jsx';
-import { projects } from '../data/projects.js';
+import { projetosPublicados } from '../data/projects.js';
 import { catalog, positioning } from '../data/catalog.js';
 import { guarantees } from '../data/guarantees.js';
-
-const stats = [
-  ['6', 'modelos prontos'],
-  ['7 a 30', 'dias de entrega'],
-  ['12 meses', 'de garantia'],
-  ['3 meses', 'de acompanhamento']
-];
 
 const modelOrder = [
   'loja-premium-whatsapp',
@@ -40,17 +33,25 @@ const modelOrder = [
 ];
 
 const orderedModels = modelOrder
-  .map((slug) => projects.find((project) => project.slug === slug))
+  .map((slug) => projetosPublicados.find((project) => project.slug === slug))
   .filter(Boolean);
 
 /**
  * Projeto de cliente lidera o portfólio do Início: é o único que prova entrega
  * real. Sem cliente publicado, o primeiro modelo assume o destaque.
  */
-const clientProject = projects.find((project) => project.kind === 'cliente');
+const clientProject = projetosPublicados.find((project) => project.kind === 'cliente');
 
 const featuredProject = clientProject || orderedModels[0];
 const otherProjects = clientProject ? orderedModels : orderedModels.slice(1);
+
+// Depende de orderedModels: a contagem acompanha quem esta publicado.
+const stats = [
+  [String(orderedModels.length), 'modelos prontos'],
+  ['7 a 30', 'dias de entrega'],
+  ['12 meses', 'de garantia'],
+  ['3 meses', 'de acompanhamento']
+];
 
 /**
  * Dores concretas no lugar de benefícios genéricos: quem se reconhece em uma

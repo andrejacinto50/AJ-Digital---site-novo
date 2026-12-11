@@ -7,7 +7,7 @@ import { writeFile } from 'node:fs/promises';
 import path from 'node:path';
 
 import { SITE_URL } from '../src/data/seo.js';
-import { projects } from '../src/data/projects.js';
+import { projetosPublicados } from '../src/data/projects.js';
 
 const today = new Date().toISOString().slice(0, 10);
 
@@ -18,7 +18,7 @@ const routes = [
   { path: '/contato', priority: '0.8', changefreq: 'yearly' },
   { path: '/sobre', priority: '0.7', changefreq: 'yearly' },
   { path: '/processo', priority: '0.7', changefreq: 'yearly' },
-  ...projects.map((project) => ({
+  ...projetosPublicados.map((project) => ({
     path: `/portfolio/${project.slug}`,
     priority: '0.8',
     changefreq: 'monthly'
