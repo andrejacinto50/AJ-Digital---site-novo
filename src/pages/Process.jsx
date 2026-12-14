@@ -8,6 +8,8 @@ import {
   UserRound
 } from 'lucide-react';
 
+import { Link } from 'react-router-dom';
+
 import PageTransition from '../components/PageTransition.jsx';
 import Seo from '../components/Seo.jsx';
 import { pageSeo } from '../data/seo.js';
@@ -209,6 +211,26 @@ export default function Process() {
             </Reveal>
           ))}
         </div>
+      </section>
+
+      <section className="section-padding process-proof-section">
+        <Reveal className="portfolio-models-note apos-grade">
+          <BadgeCheck size={26} />
+
+          <div>
+            <p>
+              <strong>Esse processo já rodou inteiro, do começo ao fim.</strong> A GCR Guia
+              Turístico passou por todas as etapas acima e hoje está no ar em domínio próprio,
+              com um painel de nove telas para a equipe manter o conteúdo sozinha.
+            </p>
+
+            <p>
+              <Link className="text-link" to="/portfolio/gcr-guia-turistico">
+                Ver o projeto e o que foi entregue <ArrowRight size={16} />
+              </Link>
+            </p>
+          </div>
+        </Reveal>
       </section>
 
       <section className="section-padding process-faq-section">

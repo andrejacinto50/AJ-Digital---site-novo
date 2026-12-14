@@ -174,6 +174,31 @@ export default function ProjectDetails() {
         </Reveal>
       </section>
 
+      {project.numeros?.length > 0 && (
+        <section className="project-numbers-section">
+          <div className="portfolio-stats-wrap">
+            {project.numeros.map(([valor, rotulo]) => (
+              <Reveal className="portfolio-stat-card" key={rotulo}>
+                <strong>{valor}</strong>
+                <span>{rotulo}</span>
+              </Reveal>
+            ))}
+          </div>
+
+          <Reveal className="project-numbers-fonte">
+            <BadgeCheck size={16} />
+            <span>
+              Números conferíveis no site do cliente. O crédito "Desenvolvido por AJ Digital"
+              está no rodapé de{' '}
+              <a href={project.link} target="_blank" rel="noreferrer">
+                {project.link.replace(/^https?:\/\//, '').replace(/\/$/, '')}
+              </a>
+              .
+            </span>
+          </Reveal>
+        </section>
+      )}
+
       <section className="section-padding project-overview-section">
         <div className="project-overview-grid">
           <Reveal className="project-overview-card">
@@ -257,6 +282,28 @@ export default function ProjectDetails() {
           ))}
         </div>
       </section>
+
+      {project.telas?.length > 0 && (
+        <section className="section-padding project-screens-section">
+          <SectionTitle
+            eyebrow="Por dentro do projeto"
+            title="As telas que foram para o ar"
+            text="Capturas do site publicado. Pode abrir e conferir cada uma delas funcionando."
+          />
+
+          <div className="project-screens-grid">
+            {project.telas.map(([src, descricao]) => (
+              <Reveal className="project-screen" key={src}>
+                <a href={project.link} target="_blank" rel="noreferrer">
+                  <img src={src} alt={descricao} width="1280" height="640" loading="lazy" decoding="async" />
+                </a>
+
+                <span>{descricao}</span>
+              </Reveal>
+            ))}
+          </div>
+        </section>
+      )}
 
       {project.engenharia && (
         <section className="section-padding project-engine-section">

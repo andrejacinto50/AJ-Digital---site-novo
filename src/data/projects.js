@@ -81,6 +81,24 @@ export const projects = [
     },
 
     /**
+     * Numeros medidos no site publico do cliente em 13/12/2026. Nada aqui vem
+     * do painel nem do contrato: e tudo conferivel abrindo gcrguiaturistico.com.br.
+     */
+    numeros: [
+      ['6', 'passeios com página própria'],
+      ['393', 'fotos publicadas na galeria'],
+      ['9', 'telas no painel administrativo'],
+      ['70+', 'campos editáveis pela equipe']
+    ],
+
+    /** Telas do projeto. A clausula 19 do contrato autoriza capturas de tela. */
+    telas: [
+      ['/gcr.webp', 'Página inicial do site da GCR Guia Turístico'],
+      ['/gcr-passeios.webp', 'Página de passeios, com um card para cada experiência'],
+      ['/gcr-galeria.webp', 'Galeria de fotos organizada por categoria']
+    ],
+
+    /**
      * O que separa um projeto sob medida de um site montado em plataforma.
      * Cada ponto e uma decisao de arquitetura com consequencia pratica para o cliente.
      */

@@ -5872,6 +5872,72 @@ html.aj-mobile .whatsapp-float {
 }
 
 /* ==========================================================================
+   DETALHE: NUMEROS DO PROJETO E TELAS PUBLICADAS
+   ========================================================================== */
+
+.project-numbers-section {
+  padding: 0 0 10px;
+}
+
+/* Linha de origem: numero sem fonte vira adjetivo, entao a fonte fica junto. */
+.project-numbers-fonte {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  max-width: 820px;
+  margin: 20px auto 0;
+  padding: 0 24px;
+  color: var(--muted);
+  font-size: .86rem;
+  line-height: 1.6;
+}
+
+.project-numbers-fonte svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--live);
+}
+
+.project-numbers-fonte a {
+  color: var(--gold-2);
+}
+
+.project-screens-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 22px;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.project-screen a {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  line-height: 0;
+}
+
+.project-screen img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: .7s ease;
+}
+
+.project-screen a:hover img {
+  transform: scale(1.05);
+}
+
+.project-screen span {
+  display: block;
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: .86rem;
+  line-height: 1.55;
+}
+
+/* ==========================================================================
    DETALHE: PAINEL ADMINISTRATIVO DO PROJETO
    ========================================================================== */
 
@@ -5938,6 +6004,11 @@ html.aj-mobile .whatsapp-float {
   color: var(--muted);
   font-size: .92rem;
   line-height: 1.65;
+}
+
+/* Variante usada quando a nota vem logo depois de uma grade, nao de um titulo. */
+.portfolio-models-note.apos-grade {
+  margin-top: 34px;
 }
 
 .portfolio-models-note {
@@ -6017,6 +6088,8 @@ html.aj-mobile .whatsapp-float {
   align-items: center;
   flex-wrap: wrap;
   gap: 12px;
+  /* Sem isso a linha de selos encosta no titulo logo abaixo. */
+  margin-bottom: 18px;
 }
 
 .project-kind-badge.is-static {
@@ -6389,9 +6462,19 @@ html.aj-mobile .whatsapp-float {
 
 .faq-item p {
   margin: 0;
-  padding: 0 20px 20px;
+  /* O respiro de baixo fica so no ultimo paragrafo: resposta com varios
+     paragrafos precisa de espaco ENTRE eles, nao depois de cada um. */
+  padding: 0 20px;
   color: var(--muted);
   line-height: 1.75;
+}
+
+.faq-item p + p {
+  margin-top: 15px;
+}
+
+.faq-item p:last-of-type {
+  padding-bottom: 20px;
 }
 
 /* GARANTIAS NO CTA FINAL */
@@ -6773,6 +6856,8 @@ html.aj-mobile .about-visual-panel {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 20px;
+  /* Separa a grade do bloco de texto e mockup que vem acima dela. */
+  margin-top: 44px;
 }
 
 .catalog-preview-card {

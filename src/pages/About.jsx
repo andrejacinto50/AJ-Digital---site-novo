@@ -56,9 +56,14 @@ const timeline = [
     'Conversando com empresários, percebi quanta coisa ainda depende de trabalho manual. A empresa nasceu daí.'
   ],
   [
+    'Entrega',
+    'Primeiro projeto de cliente no ar',
+    'A GCR Guia Turístico ganhou site em domínio próprio e um painel de nove telas para a equipe tocar o conteúdo sozinha.'
+  ],
+  [
     'Hoje',
-    'Sistemas, integrações e automações',
-    'Sites, painéis administrativos, APIs, bancos de dados e automação de processos — com IA como ferramenta de apoio.'
+    'Sistemas, integrações e agentes de IA',
+    'Sites, painéis administrativos, APIs, bancos de dados e automação de processos — agora com agentes de inteligência artificial como frente própria.'
   ]
 ];
 

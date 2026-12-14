@@ -59,7 +59,7 @@ const exemplos = [
   [
     CalendarCheck,
     'Turismo e passeios',
-    'Estilo do passeio, quantidade de pessoas e data disponível conferidos antes de a conversa chegar em você — do jeito que já funciona no projeto da GCR Guia Turístico.'
+    'Estilo do passeio, quantidade de pessoas e data desejada chegam organizados antes de a conversa começar. No projeto da GCR Guia Turístico isso já acontece por formulário; com um agente, a conversa inteira acontece no WhatsApp.'
   ]
 ];
 
@@ -239,7 +239,7 @@ export default function AgentesIA() {
           ))}
         </div>
 
-        <Reveal className="portfolio-models-note">
+        <Reveal className="portfolio-models-note apos-grade">
           <MapPin size={26} />
 
           <div>
