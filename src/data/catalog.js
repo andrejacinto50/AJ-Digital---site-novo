@@ -1,4 +1,4 @@
-import { Bot, Globe2, MonitorCog, Smartphone } from 'lucide-react';
+import { Bot, BrainCircuit, Globe2, MonitorCog, Smartphone } from 'lucide-react';
 
 /**
  * Catálogo do que a AJ Digital desenvolve.
@@ -12,7 +12,8 @@ import { Bot, Globe2, MonitorCog, Smartphone } from 'lucide-react';
 export const positioning = {
   description:
     'Desenvolvemos soluções digitais sob medida para apresentar sua empresa, ' +
-    'organizar processos e automatizar tarefas do dia a dia.'
+    'organizar processos e colocar inteligência artificial para cuidar do que ' +
+    'se repete todo dia.'
 };
 
 export const catalog = [
@@ -92,6 +93,31 @@ export const catalog = [
       ['Automação de tarefas administrativas', 'Aquilo que se repete todo dia deixa de consumir tempo da equipe.'],
       ['Fluxos personalizados', 'Montados de acordo com o processo real da sua empresa.'],
       ['Integrações com APIs e plataformas externas', 'Conectando o que sua empresa já usa.']
+    ]
+  },
+
+  {
+    id: 'agentes',
+    icon: BrainCircuit,
+    title: 'Agentes de inteligência artificial',
+    summary:
+      'Um agente não é um robô de respostas prontas. Ele entende o que a pessoa pediu, consulta o que precisa e devolve a resposta certa.',
+    destaques: [
+      'Atendimento no WhatsApp com IA',
+      'Triagem automática do que chega',
+      'Leitura de pedido e de mensagem',
+      'Resumo e relatório automáticos'
+    ],
+    items: [
+      ['Atendimento no WhatsApp com IA', 'Responde o primeiro contato a qualquer hora e passa para você o que precisa de gente.'],
+      ['Triagem do que chega', 'Separa por tipo, urgência e serviço antes de aparecer na sua tela.'],
+      ['Leitura de pedido e de mensagem', 'O agente entende o que o cliente pediu e organiza no formato do seu processo.'],
+      ['Consulta de disponibilidade e preço', 'Ele olha a sua agenda ou a sua tabela antes de responder, em vez de chutar.'],
+      ['Resumo do dia', 'O que entrou, o que ficou pendente e o que precisa de resposta, em uma mensagem.'],
+      ['Relatórios automáticos', 'O número que você olha toda semana chega pronto, sem ninguém montar.'],
+      ['Qualificação de orçamento', 'As perguntas que você sempre precisa fazer, feitas antes de a conversa chegar em você.'],
+      ['Agente sobre o seu sistema', 'Quando já existe sistema ou planilha, o agente consulta o que está lá dentro.'],
+      ['Acompanhamento e lembrete', 'Retomada de conversa parada e lembrete do que foi combinado.']
     ]
   },
 

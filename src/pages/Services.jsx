@@ -1,10 +1,10 @@
 import {
   ArrowRight,
   BadgeCheck,
+  BrainCircuit,
   Code2,
   DatabaseBackup,
   Layers3,
-  MessageCircle,
   MonitorSmartphone,
   Rocket,
   ServerOff,
@@ -41,9 +41,9 @@ const mainServices = [
     'Automatizamos tarefas repetitivas para sua empresa economizar tempo, organizar demandas e trabalhar com mais eficiência.'
   ],
   [
-    MessageCircle,
-    'WhatsApp e atendimento',
-    'Soluções para facilitar contatos, respostas, orçamentos, direcionamentos e atendimento ao cliente pelo WhatsApp.'
+    BrainCircuit,
+    'Agentes de inteligência artificial',
+    'O atendimento inicial no WhatsApp feito por um agente que entende o pedido, consulta o que precisa e passa para você só o que precisa de gente.'
   ],
   [
     Code2,

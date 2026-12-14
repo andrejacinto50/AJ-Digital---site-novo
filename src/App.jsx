@@ -7,6 +7,7 @@ import WhatsAppButton from './components/WhatsAppButton.jsx';
 import Home from './pages/Home.jsx';
 import About from './pages/About.jsx';
 import Services from './pages/Services.jsx';
+import AgentesIA from './pages/AgentesIA.jsx';
 import Portfolio from './pages/Portfolio.jsx';
 import Process from './pages/Process.jsx';
 import Contact from './pages/Contact.jsx';
@@ -73,6 +74,7 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/sobre" element={<About />} />
           <Route path="/servicos" element={<Services />} />
+          <Route path="/agentes-de-ia" element={<AgentesIA />} />
           <Route path="/portfolio" element={<Portfolio />} />
           <Route path="/portfolio/:slug" element={<ProjectDetails />} />
           <Route path="/processo" element={<Process />} />

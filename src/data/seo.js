@@ -55,6 +55,14 @@ export const pageSeo = {
     path: '/portfolio'
   },
 
+  agentes: {
+    title: `Agentes de IA para empresas na ${REGION} | AJ Digital`,
+    description:
+      'Agentes de inteligência artificial feitos sob medida a partir do processo da sua ' +
+      'empresa. Visita presencial para analisar a rotina, sem custo. A partir de R$ 400.',
+    path: '/agentes-de-ia'
+  },
+
   process: {
     title: 'Como funciona um projeto | Processo da AJ Digital',
     description:

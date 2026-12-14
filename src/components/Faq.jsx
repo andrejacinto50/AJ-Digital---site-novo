@@ -43,6 +43,16 @@ export const faqItems = [
       'desenvolvimento e 3 meses do Programa de Acompanhamento AJ Digital.'
   },
   {
+    question: 'O que é um agente de IA e o que ele faz na minha empresa?',
+    answer:
+      'É um atendente digital construído sobre as informações da sua empresa — seus serviços, ' +
+      'seus preços, suas regras. Ele responde o primeiro contato a qualquer hora, entende o que ' +
+      'a pessoa pediu, consulta o que precisa e passa para você só o que precisa de gente.\n\n' +
+      'O valor fica entre R$ 400 e R$ 1.200 por agente, conforme o que ele precisa resolver ' +
+      'sozinho, e mais de um entra como pacote com desconto. Antes de orçar eu vou até a sua ' +
+      'empresa olhar o processo, sem custo.'
+  },
+  {
     question: 'Os sites são feitos em WordPress?',
     answer:
       'Não. Cada projeto é escrito do zero, sem tema comprado, sem construtor de páginas e sem ' +

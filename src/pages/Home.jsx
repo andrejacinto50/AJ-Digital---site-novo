@@ -215,7 +215,7 @@ export default function Home() {
             <span className="eyebrow">O que a AJ Digital faz</span>
 
             <h2>
-              Quatro frentes, um objetivo: resolver o problema da sua empresa.
+              Cinco frentes, um objetivo: resolver o problema da sua empresa.
             </h2>
 
             <p>
@@ -226,8 +226,9 @@ export default function Home() {
 
             <p>
               Site para apresentar, sistema para organizar a operação, automação para eliminar o
-              repetitivo e experiência mobile para atender onde o seu cliente está. Muitas vezes,
-              uma combinação deles.
+              repetitivo, agente de inteligência artificial para cuidar do que hoje consome o seu
+              dia e experiência mobile para atender onde o seu cliente está. Muitas vezes, uma
+              combinação deles.
             </p>
 
             <a
@@ -291,6 +292,10 @@ export default function Home() {
         </div>
 
         <div className="section-more">
+          <Link className="primary-btn" to="/agentes-de-ia">
+            Conhecer os agentes de IA <ArrowRight size={17} />
+          </Link>
+
           <Link className="secondary-btn" to="/servicos#catalogo">
             Ver tudo o que a AJ Digital desenvolve <ArrowRight size={17} />
           </Link>

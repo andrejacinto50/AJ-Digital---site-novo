@@ -14,6 +14,7 @@ const today = new Date().toISOString().slice(0, 10);
 const routes = [
   { path: '/', priority: '1.0', changefreq: 'monthly' },
   { path: '/servicos', priority: '0.9', changefreq: 'monthly' },
+  { path: '/agentes-de-ia', priority: '0.9', changefreq: 'monthly' },
   { path: '/portfolio', priority: '0.9', changefreq: 'monthly' },
   { path: '/contato', priority: '0.8', changefreq: 'yearly' },
   { path: '/sobre', priority: '0.7', changefreq: 'yearly' },

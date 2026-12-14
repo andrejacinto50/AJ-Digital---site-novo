@@ -6,6 +6,7 @@ const navItems = [
   { label: 'Início', path: '/' },
   { label: 'Sobre', path: '/sobre' },
   { label: 'Serviços', path: '/servicos' },
+  { label: 'Agentes de IA', path: '/agentes-de-ia' },
   { label: 'Portfólio', path: '/portfolio' },
   { label: 'Processo', path: '/processo' },
   { label: 'Contato', path: '/contato' }

@@ -53,6 +53,7 @@ export default function Footer() {
           <Link to="/">Início</Link>
           <Link to="/sobre">Sobre</Link>
           <Link to="/servicos">Serviços</Link>
+          <Link to="/agentes-de-ia">Agentes de IA</Link>
           <Link to="/portfolio">Portfólio</Link>
           <Link to="/processo">Processo</Link>
           <Link to="/contato">Contato</Link>
@@ -61,6 +62,7 @@ export default function Footer() {
         <div className="footer-solutions-column">
           <h4>Soluções</h4>
 
+          <span>Agentes de Inteligência Artificial</span>
           <span>Sites Profissionais</span>
           <span>Automação de Processos</span>
           <span>Sistemas Sob Medida</span>
